@@ -151,54 +151,54 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: v
   <div class="home-grid">
     <div class="home-card" onclick="goPage('bmi')">
       <div class="home-card-ico">📊</div>
-      <div class="home-card-nm">BMI Hisoblash</div>
-      <div class="home-card-sb">Tana massa indeksi</div>
+      <div class="home-card-nm" id="hc-bmi-nm">BMI Hisoblash</div>
+      <div class="home-card-sb" id="hc-bmi-sb">Tana massa indeksi</div>
     </div>
     <div class="home-card" onclick="goPage('bju')">
       <div class="pro-tag">PRO</div>
       <div class="home-card-ico">🧮</div>
-      <div class="home-card-nm">BJU Kalkulyator</div>
-      <div class="home-card-sb">Kunlik meyor</div>
+      <div class="home-card-nm" id="hc-bju-nm">BJU Kalkulyator</div>
+      <div class="home-card-sb" id="hc-bju-sb">Kunlik meyor</div>
     </div>
     <div class="home-card" onclick="goPage('gormon')">
       <div class="pro-tag">PRO</div>
       <div class="home-card-ico">🧪</div>
-      <div class="home-card-nm">Gormon Tahlili</div>
-      <div class="home-card-sb">Qaysilarni tekshirish</div>
+      <div class="home-card-nm" id="hc-gorm-nm">Gormon Tahlili</div>
+      <div class="home-card-sb" id="hc-gorm-sb">Qaysilarni tekshirish</div>
     </div>
     <div class="home-card" onclick="goPage('qadam')">
       <div class="pro-tag">PRO</div>
       <div class="home-card-ico">👣</div>
-      <div class="home-card-nm">Qadam Hisobi</div>
-      <div class="home-card-sb">Kunlik maqsad</div>
+      <div class="home-card-nm" id="hc-qadam-nm">Qadam Hisobi</div>
+      <div class="home-card-sb" id="hc-qadam-sb">Kunlik maqsad</div>
     </div>
   </div>
   <div class="home-row" onclick="goPage('register')" style="background:linear-gradient(135deg,#1a0a00,#2d1500);border-color:var(--gold)">
     <div class="home-row-ico">⭐</div>
-    <div style="flex:1"><div class="home-row-nm" style="color:var(--gold)">Premium olish</div><div class="home-row-sb">99,000 so'm / oyiga</div></div>
+    <div style="flex:1"><div class="home-row-nm" id="hr-prem-nm" style="color:var(--gold)">Premium olish</div><div class="home-row-sb" id="hr-prem-sb">99,000 so'm / oyiga</div></div>
     <div style="color:var(--gold)">›</div>
   </div>
   <div class="home-row" onclick="goPage('progress')">
     <div class="home-row-ico">📈</div>
-    <div style="flex:1"><div class="home-row-nm">Haftalik Natijalar</div><div class="home-row-sb">Progress va yulduzlarim</div></div>
+    <div style="flex:1"><div class="home-row-nm" id="hr-prog-nm">Haftalik Natijalar</div><div class="home-row-sb" id="hr-prog-sb">Progress va yulduzlarim</div></div>
     <div class="pro-tag" style="position:static;margin-right:8px">PRO</div>
     <div style="color:var(--text2)">›</div>
   </div>
   <div class="home-row" onclick="goPage('ovqat')">
     <div class="home-row-ico">🥗</div>
-    <div style="flex:1"><div class="home-row-nm">Ovqatlanish Rejimi</div><div class="home-row-sb">Vaqt va kaloriya bilan</div></div>
+    <div style="flex:1"><div class="home-row-nm" id="hr-ovqat-nm">Ovqatlanish Rejimi</div><div class="home-row-sb" id="hr-ovqat-sb">Vaqt va kaloriya bilan</div></div>
     <div class="pro-tag" style="position:static;margin-right:8px">PRO</div>
     <div style="color:var(--text2)">›</div>
   </div>
   <div class="home-row" onclick="goPage('vitamin')">
     <div class="home-row-ico">💊</div>
-    <div style="flex:1"><div class="home-row-nm">Vitaminlar</div><div class="home-row-sb">Doza va ichish tartibi</div></div>
+    <div style="flex:1"><div class="home-row-nm" id="hr-vit-nm">Vitaminlar</div><div class="home-row-sb" id="hr-vit-sb">Doza va ichish tartibi</div></div>
     <div class="pro-tag" style="position:static;margin-right:8px">PRO</div>
     <div style="color:var(--text2)">›</div>
   </div>
   <div class="home-row" onclick="goPage('sport')">
     <div class="home-row-ico">🏋️</div>
-    <div style="flex:1"><div class="home-row-nm">Sport Qoshimchalari</div><div class="home-row-sb">Vazn olish / Yog yoqish</div></div>
+    <div style="flex:1"><div class="home-row-nm" id="hr-sport-nm">Sport Qoshimchalari</div><div class="home-row-sb" id="hr-sport-sb">Vazn olish / Yog yoqish</div></div>
     <div class="pro-tag" style="position:static;margin-right:8px">PRO</div>
     <div style="color:var(--text2)">›</div>
   </div>
@@ -206,11 +206,11 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: v
 
 <!-- YOG FOIZI -->
 <div class="page" id="pg-bmi">
-  <div class="sec-title">📊 <span>Yog Foizi Tahlili</span></div>
+  <div class="sec-title">📊 <span id="pg-bmi-title">Yog Foizi Tahlili</span></div>
   <div class="card">
     <div class="g2" style="gap:10px;margin-bottom:12px">
-      <div class="igroup" style="margin-bottom:0"><div class="ilbl">Yosh</div><input type="number" class="ifield" id="b-yosh" placeholder="30"></div>
-      <div class="igroup" style="margin-bottom:0"><div class="ilbl">Jins</div>
+      <div class="igroup" style="margin-bottom:0"><div class="ilbl" id="lb-yosh">Yosh</div><input type="number" class="ifield" id="b-yosh" placeholder="30"></div>
+      <div class="igroup" style="margin-bottom:0"><div class="ilbl" id="lb-jins">Jins</div>
         <select class="iselect" id="b-jins" onchange="toggleDumba()">
           <option value="e">Erkak</option>
           <option value="a">Ayol</option>
@@ -218,18 +218,18 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: v
       </div>
     </div>
     <div class="g2" style="gap:10px;margin-bottom:12px">
-      <div class="igroup" style="margin-bottom:0"><div class="ilbl">Vazn (kg)</div><input type="number" class="ifield" id="b-vazn" placeholder="70"></div>
-      <div class="igroup" style="margin-bottom:0"><div class="ilbl">Boy (sm)</div><input type="number" class="ifield" id="b-boy" placeholder="170"></div>
+      <div class="igroup" style="margin-bottom:0"><div class="ilbl" id="lb-vazn">Vazn (kg)</div><input type="number" class="ifield" id="b-vazn" placeholder="70"></div>
+      <div class="igroup" style="margin-bottom:0"><div class="ilbl" id="lb-boy">Boy (sm)</div><input type="number" class="ifield" id="b-boy" placeholder="170"></div>
     </div>
     <div class="g2" style="gap:10px;margin-bottom:12px">
-      <div class="igroup" style="margin-bottom:0"><div class="ilbl">Bel aylanasi (sm)</div><input type="number" class="ifield" id="b-bel" placeholder="85"></div>
-      <div class="igroup" style="margin-bottom:0"><div class="ilbl">Boyin aylanasi (sm)</div><input type="number" class="ifield" id="b-boyin" placeholder="38"></div>
+      <div class="igroup" style="margin-bottom:0"><div class="ilbl" id="lb-bel">Bel aylanasi (sm)</div><input type="number" class="ifield" id="b-bel" placeholder="85"></div>
+      <div class="igroup" style="margin-bottom:0"><div class="ilbl" id="lb-boyin">Boyin aylanasi (sm)</div><input type="number" class="ifield" id="b-boyin" placeholder="38"></div>
     </div>
     <div class="igroup" id="dumba-group" style="display:none">
-      <div class="ilbl">Dumba aylanasi (sm) — ayollar uchun</div>
+      <div class="ilbl" id="lb-dumba">Dumba aylanasi (sm) — ayollar uchun</div>
       <input type="number" class="ifield" id="b-dumba" placeholder="95">
     </div>
-    <button class="btn-blue" onclick="calcYog()">Hisoblash</button>
+    <button class="btn-blue" id="btn-calc-yog" onclick="calcYog()">Hisoblash</button>
 
     <div class="res-box" id="bmi-res">
       <!-- Main result -->
@@ -271,10 +271,10 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: v
 
 <!-- BJU -->
 <div class="page" id="pg-bju">
-  <div class="sec-title">🧮 <span>BJU Kalkulyator</span></div>
+  <div class="sec-title">🧮 <span id="pg-bju-title">BJU Kalkulyator</span></div>
   <div class="card" style="position:relative">
     <div class="locked-overlay" id="bju-lock"><div class="lock-ico">🔒</div><div class="lock-txt">Premium foydalanuvchilar uchun</div><button class="lock-btn" onclick="goPage('premium')">Premium olish</button></div>
-    <div class="igroup"><div class="ilbl">Maqsad</div>
+    <div class="igroup"><div class="ilbl" id="lb-maqsad">Maqsad</div>
       <select class="iselect" id="bju-maq" onchange="toggleMaqFields()">
         <option value="kam">Vazn kamaytirish</option>
         <option value="ush">Vazn ushlab turish</option>
@@ -282,8 +282,8 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: v
       </select>
     </div>
     <div id="maq-fields">
-      <div class="igroup"><div class="ilbl">Maqsad vazn (kg)</div><input type="number" class="ifield" id="bju-mvazn" placeholder="75"></div>
-      <div class="igroup"><div class="ilbl">Muddat</div>
+      <div class="igroup"><div class="ilbl" id="lb-mvazn">Maqsad vazn (kg)</div><input type="number" class="ifield" id="bju-mvazn" placeholder="75"></div>
+      <div class="igroup"><div class="ilbl" id="lb-muddat">Muddat</div>
         <select class="iselect" id="bju-muddat">
           <option value="1">1 oy</option><option value="2">2 oy</option>
           <option value="3" selected>3 oy</option><option value="4">4 oy</option>
@@ -291,7 +291,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: v
         </select>
       </div>
     </div>
-    <div class="igroup"><div class="ilbl">Faollik darajasi</div>
+    <div class="igroup"><div class="ilbl" id="lb-faollik">Faollik darajasi</div>
       <select class="iselect" id="bju-faol">
         <option value="1.2">Kam harakatli</option>
         <option value="1.375">Engil faollik</option>
@@ -299,7 +299,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: v
         <option value="1.725">Yuqori faollik</option>
       </select>
     </div>
-    <button class="btn-blue" onclick="calcBJU()">Hisoblash</button>
+    <button class="btn-blue" id="btn-calc-bju" onclick="calcBJU()">Hisoblash</button>
     <div class="res-box" id="bju-res">
       <div class="g4" style="margin-bottom:12px">
         <div class="sbox"><div class="sval" id="bju-kk" style="color:var(--accent);font-size:15px">-</div><div class="slbl">Kkal</div></div>
@@ -315,7 +315,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: v
 
 <!-- GORMON -->
 <div class="page" id="pg-gormon">
-  <div class="sec-title">🧪 <span>Gormon Tahlillari</span></div>
+  <div class="sec-title">🧪 <span id="pg-gorm-title">Gormon Tahlillari</span></div>
   <div class="card" style="position:relative">
     <div class="locked-overlay" id="gorm-lock"><div class="lock-ico">🔒</div><div class="lock-txt">Premium foydalanuvchilar uchun</div><button class="lock-btn" onclick="goPage('premium')">Premium olish</button></div>
     <div class="tab-row" id="gtabs">
@@ -330,7 +330,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: v
 
 <!-- OVQAT -->
 <div class="page" id="pg-ovqat">
-  <div class="sec-title">🥗 <span>Ovqatlanish Rejimi</span></div>
+  <div class="sec-title">🥗 <span id="pg-ovqat-title">Ovqatlanish Rejimi</span></div>
   <div class="card" style="position:relative">
     <div class="locked-overlay" id="ovqat-lock"><div class="lock-ico">🔒</div><div class="lock-txt">Premium foydalanuvchilar uchun</div><button class="lock-btn" onclick="goPage('premium')">Premium olish</button></div>
     <div class="g3" id="ovqat-stats" style="margin-bottom:14px">
@@ -345,7 +345,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: v
 
 <!-- VITAMIN -->
 <div class="page" id="pg-vitamin">
-  <div class="sec-title">💊 <span>Vitaminlar</span></div>
+  <div class="sec-title">💊 <span id="pg-vit-title">Vitaminlar</span></div>
   <div class="card" style="position:relative">
     <div class="locked-overlay" id="vit-lock"><div class="lock-ico">🔒</div><div class="lock-txt">Premium foydalanuvchilar uchun</div><button class="lock-btn" onclick="goPage('premium')">Premium olish</button></div>
     <div class="tab-row">
@@ -358,7 +358,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: v
 
 <!-- SPORT -->
 <div class="page" id="pg-sport">
-  <div class="sec-title">🏋️ <span>Sport Qoshimchalari</span></div>
+  <div class="sec-title">🏋️ <span id="pg-sport-title">Sport Qoshimchalari</span></div>
   <div class="card" style="position:relative">
     <div class="locked-overlay" id="sport-lock"><div class="lock-ico">🔒</div><div class="lock-txt">Premium foydalanuvchilar uchun</div><button class="lock-btn" onclick="goPage('premium')">Premium olish</button></div>
     <div class="tab-row">
@@ -371,7 +371,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: v
 
 <!-- QADAM -->
 <div class="page" id="pg-qadam">
-  <div class="sec-title">👣 <span>Kunlik Qadam</span></div>
+  <div class="sec-title">👣 <span id="pg-qadam-title">Kunlik Qadam</span></div>
   <div class="card" style="position:relative">
     <div class="locked-overlay" id="qadam-lock"><div class="lock-ico">🔒</div><div class="lock-txt">Premium foydalanuvchilar uchun</div><button class="lock-btn" onclick="goPage('premium')">Premium olish</button></div>
     <div class="step-circ" id="scirc">
@@ -380,7 +380,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: v
         <div class="step-sub">/ 12,000</div>
       </div>
     </div>
-    <div class="igroup"><div class="ilbl">Bugungi qadam soni</div><input type="number" class="ifield" id="qadam-inp" placeholder="5000" oninput="updateSteps()"></div>
+    <div class="igroup"><div class="ilbl" id="lb-qadam">Bugungi qadam soni</div><input type="number" class="ifield" id="qadam-inp" placeholder="5000" oninput="updateSteps()"></div>
     <div class="g2" style="margin-bottom:12px">
       <div class="sbox"><div class="sval" id="q-kkal" style="color:var(--green)">0</div><div class="slbl">Yoqilgan kkal</div></div>
       <div class="sbox"><div class="sval" id="q-km" style="color:var(--accent)">0.0</div><div class="slbl">Km masofa</div></div>
@@ -396,8 +396,8 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: v
 <div class="page" id="pg-premium">
   <div class="prem-hero">
     <div class="prem-ico">⭐</div>
-    <div class="prem-title">HealthPro Premium</div>
-    <div class="prem-sub">Soglik va vazn boshqaruvining eng toliq tizimi</div>
+    <div class="prem-title" id="prem-title">HealthPro Premium</div>
+    <div class="prem-sub" id="prem-sub">Soglik va vazn boshqaruvining eng toliq tizimi</div>
   </div>
   <div class="price-box">
     <div class="price-old">199,000 som/oy</div>
@@ -432,7 +432,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: v
 
 <!-- REYTING -->
 <div class="page" id="pg-reyting">
-  <div class="sec-title">⭐ <span>Baho va Fikrlar</span></div>
+  <div class="sec-title">⭐ <span id="pg-rating-title">Baho va Fikrlar</span></div>
 
   <div class="card" style="text-align:center;padding:24px">
     <div style="font-size:48px;margin-bottom:12px">💬</div>
@@ -453,15 +453,15 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: v
 
     <div style="margin-bottom:12px">
       <div class="igroup" style="margin-bottom:10px">
-        <div class="ilbl">Ismingiz (ixtiyoriy)</div>
+        <div class="ilbl" id="lb-rev-ism">Ismingiz (ixtiyoriy)</div>
         <input type="text" class="ifield" id="rev-ism" placeholder="Masalan: Aziz T.">
       </div>
       <div class="igroup" style="margin-bottom:0">
-        <div class="ilbl">Fikringiz</div>
+        <div class="ilbl" id="lb-rev-fikr">Fikringiz</div>
         <textarea class="ifield" id="rev-fikr" placeholder="App haqida fikringizni yozing..." rows="3" style="resize:none;font-family:inherit"></textarea>
       </div>
     </div>
-    <button class="btn-gold" onclick="openForm()" style="margin-bottom:8px">Yuborish</button>
+    <button class="btn-gold" id="btn-rev-send" onclick="openForm()" style="margin-bottom:8px">Yuborish</button>
   </div>
 
   <div class="card">
@@ -484,30 +484,30 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: v
 
 <!-- REGISTER PAGE -->
 <div class="page" id="pg-register">
-  <div class="sec-title">📝 <span>Ro'yxatdan o'tish</span></div>
+  <div class="sec-title">📝 <span id="pg-reg-title">Ro'yxatdan o'tish</span></div>
   <div class="card">
     <div style="text-align:center;margin-bottom:16px">
       <div style="font-size:40px">👤</div>
       <div style="font-size:13px;color:var(--text2);margin-top:6px">Ma'lumotlaringizni kiriting</div>
     </div>
-    <div class="igroup"><div class="ilbl">Ism Familiya</div>
+    <div class="igroup"><div class="ilbl" id="lb-ism">Ism Familiya</div>
       <input type="text" class="ifield" id="reg-ism" placeholder="Masalan: Aziz Karimov">
     </div>
-    <div class="igroup"><div class="ilbl">Telefon raqam</div>
+    <div class="igroup"><div class="ilbl" id="lb-tel">Telefon raqam</div>
       <input type="tel" class="ifield" id="reg-tel" placeholder="+998 90 123 45 67">
     </div>
     <div class="g2" style="gap:10px;margin-bottom:12px">
-      <div class="igroup" style="margin-bottom:0"><div class="ilbl">Yosh</div>
+      <div class="igroup" style="margin-bottom:0"><div class="ilbl" id="lb-reg-yosh">Yosh</div>
         <input type="number" class="ifield" id="reg-yosh" placeholder="30">
       </div>
-      <div class="igroup" style="margin-bottom:0"><div class="ilbl">Jins</div>
+      <div class="igroup" style="margin-bottom:0"><div class="ilbl" id="lb-reg-jins">Jins</div>
         <select class="iselect" id="reg-jins">
           <option value="erkak">Erkak</option>
           <option value="ayol">Ayol</option>
         </select>
       </div>
     </div>
-    <div class="igroup"><div class="ilbl">Maqsad</div>
+    <div class="igroup"><div class="ilbl" id="lb-reg-maqsad">Maqsad</div>
       <select class="iselect" id="reg-maqsad">
         <option value="kamaytirish">Vazn kamaytirish</option>
         <option value="ushlab">Vazn ushlab turish</option>
@@ -515,14 +515,14 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: v
         <option value="soglik">Umumiy soglik</option>
       </select>
     </div>
-    <button class="btn-gold" onclick="submitRegister()">Davom etish →</button>
+    <button class="btn-gold" id="btn-register" onclick="submitRegister()">Davom etish →</button>
     <div class="info-box" style="margin-top:12px">Ma'lumotlaringiz xavfsiz saqlanadi va uchinchi shaxslarga berilmaydi.</div>
   </div>
 </div>
 
 <!-- PAYMENT PAGE -->
 <div class="page" id="pg-payment">
-  <div class="sec-title">💳 <span>To'lov</span></div>
+  <div class="sec-title">💳 <span id="pg-pay-title">To'lov</span></div>
   <div class="card" style="text-align:center">
     <div style="font-size:48px;margin-bottom:12px">⭐</div>
     <div style="font-size:20px;font-weight:800;color:var(--gold);margin-bottom:4px">HealthPro Premium</div>
@@ -596,14 +596,14 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: v
       <button onclick="copyCard()" style="margin-top:10px;background:var(--gold);color:#000;border:none;border-radius:8px;padding:6px 16px;font-size:12px;font-weight:700;cursor:pointer">Nusxalash</button>
     </div>
 
-    <button class="btn-gold" onclick="paymentDone()" style="margin-bottom:10px">To'lov qildim ✓</button>
+    <button class="btn-gold" id="btn-pay-done" onclick="paymentDone()" style="margin-bottom:10px">To'lov qildim ✓</button>
     <button onclick="goPage('premium')" style="width:100%;padding:12px;background:transparent;color:var(--text2);border:1px solid var(--border);border-radius:12px;font-size:13px;cursor:pointer">Orqaga</button>
   </div>
 </div>
 
 <!-- PROGRESS PAGE -->
 <div class="page" id="pg-progress" >
-  <div class="sec-title">📈 <span>Haftalik Natijalar</span></div>
+  <div class="sec-title">📈 <span id="pg-prog-title">Haftalik Natijalar</span></div>
 
   <!-- Stars display -->
   <div class="card" style="text-align:center;margin-bottom:12px">
@@ -620,19 +620,19 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: v
   <div class="card" style="margin-bottom:12px">
     <div style="font-size:14px;font-weight:700;margin-bottom:12px">Haftalik natija kiriting</div>
     <div class="g2" style="gap:10px;margin-bottom:12px">
-      <div class="igroup" style="margin-bottom:0"><div class="ilbl">Hozirgi vazn (kg)</div><input type="number" class="ifield" id="pr-vazn" placeholder="90"></div>
-      <div class="igroup" style="margin-bottom:0"><div class="ilbl">Bel (sm)</div><input type="number" class="ifield" id="pr-bel" placeholder="95"></div>
+      <div class="igroup" style="margin-bottom:0"><div class="ilbl" id="lb-cur-vazn">Hozirgi vazn (kg)</div><input type="number" class="ifield" id="pr-vazn" placeholder="90"></div>
+      <div class="igroup" style="margin-bottom:0"><div class="ilbl" id="lb-cur-bel">Bel (sm)</div><input type="number" class="ifield" id="pr-bel" placeholder="95"></div>
     </div>
     <div class="g2" style="gap:10px;margin-bottom:12px">
-      <div class="igroup" style="margin-bottom:0"><div class="ilbl">Qorin (sm)</div><input type="number" class="ifield" id="pr-qorin" placeholder="100"></div>
-      <div class="igroup" style="margin-bottom:0"><div class="ilbl">Dum-ba (sm)</div><input type="number" class="ifield" id="pr-dumba" placeholder="105"></div>
+      <div class="igroup" style="margin-bottom:0"><div class="ilbl" id="lb-cur-qorin">Qorin (sm)</div><input type="number" class="ifield" id="pr-qorin" placeholder="100"></div>
+      <div class="igroup" style="margin-bottom:0"><div class="ilbl" id="lb-cur-dumba">Dum-ba (sm)</div><input type="number" class="ifield" id="pr-dumba" placeholder="105"></div>
     </div>
     <div class="igroup">
-      <div class="ilbl">Izoh (ixtiyoriy)</div>
+      <div class="ilbl" id="lb-izoh">Izoh (ixtiyoriy)</div>
       <textarea class="ifield" id="pr-izoh" placeholder="Bu hafta qanday kechdi?" rows="2" style="resize:none;font-family:inherit"></textarea>
     </div>
     <div class="igroup">
-      <div class="ilbl">Foto (ixtiyoriy) — vazn o'lchov yoki progress</div>
+      <div class="ilbl" id="lb-foto">Foto (ixtiyoriy) — vazn o'lchov yoki progress</div>
       <div id="photo-upload-area" style="border:2px dashed var(--border);border-radius:12px;padding:16px;text-align:center;cursor:pointer" onclick="document.getElementById('pr-foto').click()">
         <div id="photo-preview" style="display:none;margin-bottom:8px">
           <img id="photo-img" style="max-width:100%;max-height:200px;border-radius:8px" src="">
@@ -645,7 +645,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: v
       </div>
       <input type="file" id="pr-foto" accept="image/*" style="display:none" onchange="previewPhoto(this)">
     </div>
-    <button class="btn-blue" onclick="saveProgress()">Natijani saqlash</button>
+    <button class="btn-blue" id="btn-save-prog" onclick="saveProgress()">Natijani saqlash</button>
   </div>
 
   <!-- Progress history -->
@@ -805,7 +805,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: v
 </div><!-- /content -->
 
 <nav class="bottom-nav">
-  <button class="nav-btn on" id="nb-home" onclick="goPage('home')"><span class="nav-icon">🏠</span>Bosh</button>
+  <button class="nav-btn on" id="nb-home" onclick="goPage('home')"><span class="nav-icon">🏠</span><span id="nb-home-txt">Bosh</span></button>
   <button class="nav-btn" id="nb-bmi" onclick="goPage('bmi')"><span class="nav-icon">📊</span>Yog</button>
   <button class="nav-btn" id="nb-vitamin" onclick="goPage('vitamin')"><span class="nav-icon">💊</span>Vitamin</button>
   <button class="nav-btn" id="nb-sport" onclick="goPage('sport')"><span class="nav-icon">🏋️</span>Sport</button>
@@ -822,10 +822,197 @@ var userData = {};
 var openSupp = -1;
 var openMeal = -1;
 
+var LANG = {
+  uz: {
+    hsub: "Sog'liq va vazn boshqaruvi markazi",
+    pbtxt: "Premium — barcha funksiyalar oching",
+    pbsub: "Oyiga atigi 99,000 som",
+    pbbtn: "Sotib olish",
+    // Nav
+    'nb-home': "Bosh", 'nb-bmi': "Yog", 'nb-vitamin': "Vitamin",
+    'nb-sport': "Sport", 'nb-premium': "Premium", 'nb-reyting': "Baho",
+    // Home page
+    'hc-bmi-nm': "BMI Hisoblash", 'hc-bmi-sb': "Tana massa indeksi",
+    'hc-bju-nm': "BJU Kalkulyator", 'hc-bju-sb': "Kunlik meyor",
+    'hc-gorm-nm': "Gormon Tahlili", 'hc-gorm-sb': "Qaysilarni tekshirish",
+    'hc-qadam-nm': "Qadam Hisobi", 'hc-qadam-sb': "Kunlik maqsad",
+    'hr-prem-nm': "Premium olish", 'hr-prem-sb': "99,000 so'm / oyiga",
+    'hr-prog-nm': "Haftalik Natijalar", 'hr-prog-sb': "Progress va yulduzlarim",
+    'hr-ovqat-nm': "Ovqatlanish Rejimi", 'hr-ovqat-sb': "Vaqt va kaloriya bilan",
+    'hr-vit-nm': "Vitaminlar", 'hr-vit-sb': "Doza va ichish tartibi",
+    'hr-sport-nm': "Sport Qoshimchalari", 'hr-sport-sb': "Vazn olish / Yog yoqish",
+    // BMI page
+    'pg-bmi-title': "Yog Foizi Tahlili",
+    'lb-yosh': "Yosh", 'lb-jins': "Jins", 'lb-vazn': "Vazn (kg)", 'lb-boy': "Boy (sm)",
+    'lb-bel': "Bel aylanasi (sm)", 'lb-boyin': "Boyin aylanasi (sm)",
+    'lb-dumba': "Dumba aylanasi (sm) — ayollar uchun",
+    'btn-calc-yog': "Hisoblash",
+    // BJU
+    'pg-bju-title': "BJU Kalkulyator",
+    'lb-maqsad': "Maqsad", 'lb-mvazn': "Maqsad vazn (kg)", 'lb-muddat': "Muddat",
+    'lb-faollik': "Faollik darajasi", 'btn-calc-bju': "Hisoblash",
+    // Register
+    'pg-reg-title': "Ro'yxatdan o'tish",
+    'lb-ism': "Ism Familiya", 'lb-tel': "Telefon raqam",
+    'lb-reg-yosh': "Yosh", 'lb-reg-jins': "Jins", 'lb-reg-maqsad': "Maqsad",
+    'btn-register': "Davom etish →",
+    // Payment
+    'pg-pay-title': "To'lov", 'btn-pay-done': "To'lov qildim ✓",
+    // Progress
+    'pg-prog-title': "Haftalik Natijalar",
+    'lb-cur-vazn': "Hozirgi vazn (kg)", 'lb-cur-bel': "Bel (sm)",
+    'lb-cur-qorin': "Qorin (sm)", 'lb-cur-dumba': "Dum-ba (sm)",
+    'lb-izoh': "Izoh (ixtiyoriy)", 'lb-foto': "Foto (ixtiyoriy)",
+    'btn-save-prog': "Natijani saqlash",
+    // Premium
+    'prem-title': "HealthPro Premium",
+    'prem-sub': "Soglik va vazn boshqaruvining eng toliq tizimi",
+    // Rating
+    'pg-rating-title': "Baho va Fikrlar",
+    'lb-rev-ism': "Ismingiz (ixtiyoriy)", 'lb-rev-fikr': "Fikringiz",
+    'btn-rev-send': "Yuborish",
+    // Gormon
+    'pg-gorm-title': "Gormon Tahlillari",
+    // Ovqat
+    'pg-ovqat-title': "Ovqatlanish Rejimi",
+    // Vitamin
+    'pg-vit-title': "Vitaminlar",
+    // Sport
+    'pg-sport-title': "Sport Qoshimchalari",
+    // Qadam
+    'pg-qadam-title': "Kunlik Qadam",
+    'lb-qadam': "Bugungi qadam soni",
+  },
+  ru: {
+    hsub: "Центр управления здоровьем и весом",
+    pbtxt: "Премиум — откройте все функции",
+    pbsub: "Всего 99 000 сум в месяц",
+    pbbtn: "Купить",
+    // Nav
+    'nb-home': "Главная", 'nb-bmi': "Жир", 'nb-vitamin': "Витамин",
+    'nb-sport': "Спорт", 'nb-premium': "Премиум", 'nb-reyting': "Оценка",
+    // Home page
+    'hc-bmi-nm': "Расчёт ИМТ", 'hc-bmi-sb': "Индекс массы тела",
+    'hc-bju-nm': "Калькулятор БЖУ", 'hc-bju-sb': "Дневная норма",
+    'hc-gorm-nm': "Анализ гормонов", 'hc-gorm-sb': "Что проверить",
+    'hc-qadam-nm': "Счётчик шагов", 'hc-qadam-sb': "Дневная цель",
+    'hr-prem-nm': "Купить Премиум", 'hr-prem-sb': "99 000 сум / в месяц",
+    'hr-prog-nm': "Еженедельные результаты", 'hr-prog-sb': "Прогресс и звёзды",
+    'hr-ovqat-nm': "Режим питания", 'hr-ovqat-sb': "Со временем и калориями",
+    'hr-vit-nm': "Витамины", 'hr-vit-sb': "Дозировка и режим приёма",
+    'hr-sport-nm': "Спортивные добавки", 'hr-sport-sb': "Набор / Сжигание жира",
+    // BMI page
+    'pg-bmi-title': "Анализ % жира",
+    'lb-yosh': "Возраст", 'lb-jins': "Пол", 'lb-vazn': "Вес (кг)", 'lb-boy': "Рост (см)",
+    'lb-bel': "Обхват талии (см)", 'lb-boyin': "Обхват шеи (см)",
+    'lb-dumba': "Обхват бёдер (см) — для женщин",
+    'btn-calc-yog': "Рассчитать",
+    // BJU
+    'pg-bju-title': "Калькулятор БЖУ",
+    'lb-maqsad': "Цель", 'lb-mvazn': "Целевой вес (кг)", 'lb-muddat': "Срок",
+    'lb-faollik': "Уровень активности", 'btn-calc-bju': "Рассчитать",
+    // Register
+    'pg-reg-title': "Регистрация",
+    'lb-ism': "Имя Фамилия", 'lb-tel': "Номер телефона",
+    'lb-reg-yosh': "Возраст", 'lb-reg-jins': "Пол", 'lb-reg-maqsad': "Цель",
+    'btn-register': "Продолжить →",
+    // Payment
+    'pg-pay-title': "Оплата", 'btn-pay-done': "Оплатил(а) ✓",
+    // Progress
+    'pg-prog-title': "Еженедельные результаты",
+    'lb-cur-vazn': "Текущий вес (кг)", 'lb-cur-bel': "Талия (см)",
+    'lb-cur-qorin': "Живот (см)", 'lb-cur-dumba': "Бёдра (см)",
+    'lb-izoh': "Примечание (необяз.)", 'lb-foto': "Фото (необяз.)",
+    'btn-save-prog': "Сохранить результат",
+    // Premium
+    'prem-title': "HealthPro Премиум",
+    'prem-sub': "Самая полная система управления здоровьем и весом",
+    // Rating
+    'pg-rating-title': "Оценки и отзывы",
+    'lb-rev-ism': "Ваше имя (необяз.)", 'lb-rev-fikr': "Ваш отзыв",
+    'btn-rev-send': "Отправить",
+    // Gormon
+    'pg-gorm-title': "Анализы гормонов",
+    // Ovqat
+    'pg-ovqat-title': "Режим питания",
+    // Vitamin
+    'pg-vit-title': "Витамины",
+    // Sport
+    'pg-sport-title': "Спортивные добавки",
+    // Qadam
+    'pg-qadam-title': "Ежедневные шаги",
+    'lb-qadam': "Количество шагов сегодня",
+  }
+};
+
 function setLang(l) {
   lang = l;
   document.getElementById('lbuz').className = l === 'uz' ? 'lang-btn on' : 'lang-btn';
   document.getElementById('lbru').className = l === 'ru' ? 'lang-btn on' : 'lang-btn';
+  applyLang(l);
+  localStorage.setItem('hp_lang', l);
+}
+
+function applyLang(l) {
+  var t = LANG[l] || LANG.uz;
+  function setText(id, txt) { var el = document.getElementById(id); if (el) el.textContent = txt; }
+  function setInnerText(id, txt) { var el = document.getElementById(id); if (el) el.innerHTML = txt; }
+
+  setText('hsub', t.hsub);
+  setText('pbtxt', t.pbtxt);
+  setText('pbsub', t.pbsub);
+  setText('pbbtn', t.pbbtn);
+
+  // Nav buttons (icon + text)
+  var navMap = {'nb-home':'nb-home','nb-bmi':'nb-bmi','nb-vitamin':'nb-vitamin','nb-sport':'nb-sport','nb-premium':'nb-premium','nb-reyting':'nb-reyting'};
+  var navIcons = {'nb-home':'🏠','nb-bmi':'📊','nb-vitamin':'💊','nb-sport':'🏋️','nb-premium':'⭐','nb-reyting':'⭐'};
+  for (var nb in navMap) {
+    var nbEl = document.getElementById(nb);
+    if (nbEl) nbEl.innerHTML = '<span class="nav-icon">' + navIcons[nb] + '</span>' + t[nb];
+  }
+
+  // Home cards
+  var homeIds = [
+    ['hc-bmi-nm','hc-bmi-sb'],['hc-bju-nm','hc-bju-sb'],
+    ['hc-gorm-nm','hc-gorm-sb'],['hc-qadam-nm','hc-qadam-sb']
+  ];
+  for (var i = 0; i < homeIds.length; i++) {
+    setText(homeIds[i][0], t[homeIds[i][0]]);
+    setText(homeIds[i][1], t[homeIds[i][1]]);
+  }
+  var rowIds = ['hr-prem','hr-prog','hr-ovqat','hr-vit','hr-sport'];
+  for (var j = 0; j < rowIds.length; j++) {
+    setText(rowIds[j]+'-nm', t[rowIds[j]+'-nm']);
+    setText(rowIds[j]+'-sb', t[rowIds[j]+'-sb']);
+  }
+
+  // Simple label/button ids
+  var simpleIds = [
+    'lb-yosh','lb-jins','lb-vazn','lb-boy','lb-bel','lb-boyin','lb-dumba',
+    'btn-calc-yog','lb-maqsad','lb-mvazn','lb-muddat','lb-faollik','btn-calc-bju',
+    'lb-ism','lb-tel','lb-reg-yosh','lb-reg-jins','lb-reg-maqsad','btn-register',
+    'btn-pay-done',
+    'lb-cur-vazn','lb-cur-bel','lb-cur-qorin','lb-cur-dumba',
+    'lb-izoh','lb-foto','btn-save-prog',
+    'prem-title','prem-sub',
+    'lb-rev-ism','lb-rev-fikr','btn-rev-send','lb-qadam'
+  ];
+  for (var k = 0; k < simpleIds.length; k++) {
+    if (t[simpleIds[k]]) setText(simpleIds[k], t[simpleIds[k]]);
+  }
+
+  // Section titles
+  var titles = {
+    'pg-bmi-title': t['pg-bmi-title'], 'pg-bju-title': t['pg-bju-title'],
+    'pg-gorm-title': t['pg-gorm-title'], 'pg-ovqat-title': t['pg-ovqat-title'],
+    'pg-vit-title': t['pg-vit-title'], 'pg-sport-title': t['pg-sport-title'],
+    'pg-qadam-title': t['pg-qadam-title'], 'pg-reg-title': t['pg-reg-title'],
+    'pg-pay-title': t['pg-pay-title'], 'pg-prog-title': t['pg-prog-title'],
+    'pg-rating-title': t['pg-rating-title']
+  };
+  for (var tid in titles) {
+    if (titles[tid]) setText(tid, titles[tid]);
+  }
 }
 
 function goPage(name) {
@@ -849,6 +1036,7 @@ function goPage(name) {
   if (name === 'vitamin') renderVit('gor');
   if (name === 'sport') renderSport('yoq');
   if (name === 'ovqat') renderMeals();
+  if (name === 'payment') updatePaymentCard();
 }
 
 function toggleMaqFields() {
@@ -1425,6 +1613,12 @@ renderRating();
 loadReviews();
 updatePaymentCard();
 checkExpiredPremiums();
+// Saqlangan tilni yuklash
+var savedLang = localStorage.getItem("hp_lang") || "uz";
+lang = savedLang;
+applyLang(savedLang);
+document.getElementById("lbuz").className = savedLang === "uz" ? "lang-btn on" : "lang-btn";
+document.getElementById("lbru").className = savedLang === "ru" ? "lang-btn on" : "lang-btn";
 
 var adminTapCount = 0;
 var adminTapTimer = null;
@@ -2079,7 +2273,8 @@ function approvePremium(key) {
     var tugash = new Date();
     tugash.setMonth(tugash.getMonth() + oy);
 
-    if (uidx >= 0) pending[uidx].status = 'tasdiqlandi';
+    // Pending ro'yxatidan butunlay ochiramiz (status o'zgartirish emas)
+    if (uidx >= 0) pending.splice(uidx, 1);
     localStorage.setItem('hp_pending', JSON.stringify(pending));
 
     // Update in Supabase
@@ -2176,6 +2371,22 @@ function checkExpiredPremiums() {
 function renderAdminUsers(users) {
   var pending = users.filter(function(u) { return u.status === 'kutilmoqda'; });
   var approved = users.filter(function(u) { return u.status === 'tasdiqlandi'; });
+
+  // Supabase'dan kelgan pending foydalanuvchilarni localStorage ga ham saqlaymiz
+  // (mahalliy ro'yxatda yo'qlarini qo'shamiz)
+  try {
+    var localPending = JSON.parse(localStorage.getItem('hp_pending') || '[]');
+    var changed = false;
+    for (var si = 0; si < pending.length; si++) {
+      var su = pending[si];
+      var found = false;
+      for (var li = 0; li < localPending.length; li++) {
+        if (localPending[li].tel === su.tel || localPending[li].ism === su.ism) { found = true; break; }
+      }
+      if (!found) { localPending.push(su); changed = true; }
+    }
+    if (changed) localStorage.setItem('hp_pending', JSON.stringify(localPending));
+  } catch(e) {}
 
   // Update counts
   var totalEl = document.getElementById('adm-total');
@@ -2405,14 +2616,22 @@ function sendAdminComment() {
 function saveAdminSettings() {
   var price = document.getElementById('adm-price').value;
   var token = document.getElementById('adm-token').value;
-  var card = document.getElementById('adm-card').value;
-  var cardname = document.getElementById('adm-cardname').value;
+  var card = document.getElementById('adm-card').value.trim();
+  var cardname = document.getElementById('adm-cardname').value.trim();
   if (price) localStorage.setItem('hp_price', price);
   if (token) localStorage.setItem('hp_bot_token', token);
+  // Bo'sh bo'lsa ham saqlash (agar mavjud bo'lsa)
   if (card) localStorage.setItem('hp_card', card);
   if (cardname) localStorage.setItem('hp_cardname', cardname);
   updatePaymentCard();
-  alert('Sozlamalar saqlandi!');
+  // Agar payment sahifasi hozir ochiq bo'lmasa ham elementlarni topib yangilaymiz
+  var allCards = document.querySelectorAll('#pay-card');
+  var allNames = document.querySelectorAll('#pay-name');
+  var savedCard = localStorage.getItem('hp_card') || '0000 0000 0000 0000';
+  var savedName = localStorage.getItem('hp_cardname') || 'Rasulbek N.';
+  for (var i = 0; i < allCards.length; i++) allCards[i].textContent = savedCard;
+  for (var j = 0; j < allNames.length; j++) allNames[j].textContent = savedName;
+  alert('Sozlamalar saqlandi! Mijozlar endi yangi karta raqamini korishadi.');
 }
 
 function updatePaymentCard() {
@@ -2424,6 +2643,8 @@ function updatePaymentCard() {
   if (nameEl) nameEl.textContent = cardname;
 }
 </script>
+</body>
+</html>
 <footer style="text-align:center; padding:20px; color:#00d4ff; font-size:13px;">
   © 2026 HealthPro. Barcha huquqlar himoyalangan.
 </footer>
